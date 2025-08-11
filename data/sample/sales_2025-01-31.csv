@@ -1,0 +1,2 @@
+order_id,customer_id,product_id,order_ts,quantity,unit_price,shipping_cost,currency,country,loyalty_tier
+10001,501,9001,2025-01-31T10:15:00Z,2,19.99,4.99,USD,DE,Silver

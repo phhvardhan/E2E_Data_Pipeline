@@ -1,0 +1,1 @@
+# See infra/NOTES.md for IaC pointers (CDK/Terraform) and OIDC role setup.
